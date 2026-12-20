@@ -25,3 +25,4 @@ You can also open CMD in this folder and run `code .` if the VS Code command-lin
 
 ## Learning note
 This is a front-end learning demo. It does not use a server, database, real checkout, payment provider or customer accounts.
+My first GitHub update!
