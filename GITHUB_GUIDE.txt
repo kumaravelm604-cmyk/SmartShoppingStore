@@ -1,0 +1,26 @@
+GITHUB GUIDE - OPTIONAL NEXT STEP
+
+Before uploading:
+1. Make sure the project runs correctly.
+2. Never add passwords, API keys, private files or personal customer data.
+3. Install Git for Windows if it is not installed.
+4. Create an empty repository on GitHub named SmartShoppingStore.
+
+Then open the project folder in VS Code and open Terminal > New Terminal.
+Run these commands one at a time:
+
+git init
+git add .
+git commit -m "Create shopping store demo"
+git branch -M main
+git remote add origin YOUR_GITHUB_REPOSITORY_URL
+git push -u origin main
+
+Replace YOUR_GITHUB_REPOSITORY_URL with the HTTPS URL copied from your own GitHub repository.
+
+For later updates:
+git add .
+git commit -m "Describe your changes"
+git push
+
+If Git asks you to identify yourself for commits, configure your Git name and email using the instructions shown by Git. Do not share passwords or access tokens.

@@ -1,0 +1,24 @@
+SMART SHOPPING STORE - START HERE
+
+1. Extract this ZIP file first. Do not edit files inside the ZIP preview.
+2. Open the extracted SmartShoppingStore folder.
+3. Click the File Explorer address bar, type cmd, and press Enter.
+4. In Command Prompt, type: code .
+5. Press Enter. The folder should open in Visual Studio Code.
+6. In VS Code, open index.html.
+7. If you have the Live Server extension, right-click index.html and choose "Open with Live Server".
+   Otherwise, double-click index.html in File Explorer to open it in your browser.
+
+If 'code' is not recognised:
+- Open VS Code normally.
+- Choose File > Open Folder.
+- Select the extracted SmartShoppingStore folder.
+
+Try these:
+- Search for "mouse".
+- Filter by Audio or Wearables.
+- Add two products to the cart.
+- Remove one product.
+- Change a product price in js/script.js and save with Ctrl+S.
+
+This is a demonstration only. It does not accept payments or place real orders.

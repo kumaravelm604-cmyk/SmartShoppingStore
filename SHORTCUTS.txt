@@ -1,0 +1,27 @@
+USEFUL WINDOWS / VS CODE SHORTCUTS
+
+Windows File Explorer:
+- Open a folder: double-click it
+- Open Command Prompt in current folder: click address bar, type cmd, press Enter
+
+Command Prompt:
+- code .       Open current folder in VS Code
+- dir          List files and folders
+- tree /f      Show folder and file structure
+- cd ..        Go to parent folder
+- cls          Clear the terminal
+- exit         Close Command Prompt
+
+VS Code:
+- Ctrl+S              Save current file
+- Ctrl+Shift+S        Save As
+- Ctrl+P              Quickly open a file
+- Ctrl+Shift+P        Open Command Palette
+- Ctrl+/              Toggle line comment
+- Ctrl+Shift+F        Search across project files
+- Alt+Up / Alt+Down  Move current line
+- Shift+Alt+Down      Copy current line down
+- Ctrl+Space          Show code suggestions
+- Ctrl+`              Show or hide integrated terminal
+
+Tip: On some keyboards, the backtick key (`) is below Esc.
